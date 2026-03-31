@@ -7,7 +7,7 @@ locals {
 }
 
 resource "aws_security_group" "this" {
-  name        = "${local.name_prefix}-sg" 
+  name        = "${local.name_prefix}"
   description = "Docker Swarm security group"
   vpc_id      = var.vpc_id
 
